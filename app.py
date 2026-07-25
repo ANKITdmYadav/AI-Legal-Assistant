@@ -1,13 +1,13 @@
 import streamlit as st
-
-from vector_database import index_documents
-from rag_pipeline import answer_query
-
 st.set_page_config(
     page_title="AI Legal Assistant",
 )
 
 st.title("AI Legal Assistant")
+
+from vector_database import index_documents
+from rag_pipeline import answer_query
+
 
 if "vector_db" not in st.session_state:
     st.session_state.vector_db = None

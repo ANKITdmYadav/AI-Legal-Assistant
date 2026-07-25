@@ -11,7 +11,7 @@ An intelligent Legal RAG (Retrieval-Augmented Generation) system that enables us
 * Cross-Encoder Reranking for improved retrieval quality
 * Source-grounded legal responses with citations
 * Streamlit-based interactive user interface
-* RAGAS evaluation for measuring retrieval and generation quality
+* DEEPEVAL evaluation for measuring retrieval and generation quality
 
 ## Tech Stack
 
@@ -23,7 +23,7 @@ An intelligent Legal RAG (Retrieval-Augmented Generation) system that enables us
 * BAAI bge-reranker-base
 * Groq LLM (GPT-OSS-120B)
 * Streamlit
-* RAGAS
+* DEEPEVAL
 
 ## System Architecture
 
@@ -33,7 +33,7 @@ User Query → Vector Retrieval + BM25 Retrieval → RRF Fusion → Cross-Encode
 
 ## Evaluation
 
-The system is evaluated using RAGAS metrics:
+The system is evaluated using DEEPEVAL metrics:
 
 * Faithfulness
 * Answer Relevancy
